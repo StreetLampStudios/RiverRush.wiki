@@ -1,6 +1,6 @@
 **Producer: Martijn Steenbergen**
 
-![Martijn Steenbergen](http://imgur.com/oYThkN7)
+![Martijn Steenbergen](http://imgur.com/oYThkN7.jpg)
 
 Additional Roles: Product Owner (Scrum) and Lead Interaction
 
