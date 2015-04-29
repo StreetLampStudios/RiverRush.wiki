@@ -1,11 +1,11 @@
 **Producer: Martijn Steenbergen**
 
-[Pic Here]
+![Martijn Steenbergen](http://imgur.com/oYThkN7)
 
 Additional Roles: Product Owner (Scrum) and Lead Interaction
 
-Student Number:  
-NetID:  
+Student Number:  4311442
+NetID:  mjwsteenbergen
 
 **Lead Designer: Job Engel**
 
