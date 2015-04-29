@@ -1,26 +1,40 @@
-Producer: Martijn Steenbergen 
+**Producer: Martijn Steenbergen**
 
 [Pic Here]
 
 Additional Roles: Product Owner (Scrum) and Lead Interaction
 
-Lead Designer: Job Engel
+Student Number:  
+NetID:  
+
+**Lead Designer: Job Engel**
 
 ![Job Engel](http://i.imgur.com/13VLIca.jpg)
 
 Additional Roles: Scrum Master (Scrum) and Communication
 
-Lead Programming: Mitchell Olsthoorn
+Student Number: 4217187  
+NetID: jjengel  
+
+**Lead Programming: Mitchell Olsthoorn**
 
 [PIC HERE]
 
-Lead Artist: Thomas Smith
+Student Number:  
+NetID:  
+
+**Lead Artist: Thomas Smith**
 
 [PIC HERE]
+
+Student Number:  
+NetID:  
 
 Additional Roles: Lead Testing
 
-Lead SFX/Audio: Rob van den Berg
+**Lead SFX/Audio: Rob van den Berg**
 
 [PIC HERE]
 
+Student Number:  
+NetID:  
