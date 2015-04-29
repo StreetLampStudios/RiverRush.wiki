@@ -25,10 +25,10 @@ NetID:
 
 **Lead Artist: Thomas Smith**
 
-[PIC HERE]
+![Thomas Smith](https://pbs.twimg.com/profile_images/580663721153945600/1Znk_mip_400x400.jpg)
 
-Student Number:  
-NetID:  
+Student Number: 4316320
+NetID: tsmith
 
 Additional Roles: Lead Testing
 
