@@ -18,10 +18,10 @@ NetID: jjengel
 
 **Lead Programming: Mitchell Olsthoorn**
 
-[PIC HERE]
+![Mitchell Olsthoorn](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/11204987_1111812382167289_4784859397889009408_n.jpg?oh=26c816789bc5d87402099c31532f586d&oe=55980B8E&__gda__=1439630393_5dd66e0f59cf24de322a9527af4e6c67)
 
-Student Number:  
-NetID:  
+Student Number: 4294882 
+NetID: mjgolsthoorn   
 
 **Lead Artist: Thomas Smith**
 
