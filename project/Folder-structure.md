@@ -1,0 +1,1 @@
+For the folder structure this project uses the maven folder structure
