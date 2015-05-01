@@ -8,7 +8,7 @@ Additional Roles: Product Owner (Scrum) and Lead Interaction
 
 NetID:  mjwsteenbergen
 
-**Lead Designer: Job Engel**
+**Lead Designer: [Job Engel](https://github.com/JobEngel)**
 
 ![Job Engel](http://i.imgur.com/13VLIca.jpg)
 
@@ -16,13 +16,13 @@ Additional Roles: Scrum Master (Scrum) and Communication
 
 NetID: jjengel  
 
-**Lead Programming: Mitchell Olsthoorn**
+**Lead Programming: [Mitchell Olsthoorn](https://github.com/mitchellolsthoorn)**
 
 ![Mitchell Olsthoorn](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/11204987_1111812382167289_4784859397889009408_n.jpg?oh=26c816789bc5d87402099c31532f586d&oe=55980B8E&__gda__=1439630393_5dd66e0f59cf24de322a9527af4e6c67)
 
 NetID: mjgolsthoorn   
 
-**Lead Artist: Thomas Smith**
+**Lead Artist: [Thomas Smith](https://github.com/txsmith)**
 
 ![Thomas Smith](https://pbs.twimg.com/profile_images/580663721153945600/1Znk_mip_400x400.jpg)
 
