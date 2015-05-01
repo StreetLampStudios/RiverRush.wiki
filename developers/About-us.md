@@ -34,7 +34,7 @@ NetID: tsmith
 
 Additional Roles: Lead Testing
 
-**Lead SFX/Audio: Rob van den Berg**
+![Rob van den Berg](https://igcdn-photos-g-a.akamaihd.net/hphotos-ak-xpf1/t51.2885-15/10838555_1506093329671326_793689512_n.jpg)
 
 [PIC HERE]
 
