@@ -1,1 +1,0 @@
-This page contains all the information about the developers of this project
