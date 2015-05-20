@@ -7,4 +7,4 @@ So you want to play the most awesome game? No worries. We've got you covered. Fo
 **Step 3 :** After about 5 seconds, start desktop.jar This will actually start the renderer  
 **Step 4 :** Grab your smartphone and go to http://riverrush.3dsplaza.com. You will connect and the game will start. (Note: You can also go to the page on your desktop using chrome/firefox or another modern browser, but please keep in mind that it is designed for use with smartphones and their accelerometer)
 
-**Step 5 :** DONT FALL OFF THE BOAT
+**Step 5 :** DON'T FALL OFF THE BOAT
