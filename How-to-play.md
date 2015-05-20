@@ -1,6 +1,6 @@
 So you want to play the most awesome game? No worries. We've got you covered. Follow these steps and you will be up and running in no time:
 
-**Step 1 :** Download all the executables from [insert url here]   
+**Step 1 :** Download all the executables from [here](https://github.com/StreetLampStudios/RiverRush/releases/tag/v0.8.0-SNAPSHOT20150520)   
 **Step 2 :** Unfortunately backend will not be compiled to a working jar. This means you will have to download the entire project. You can download this [here](https://github.com/StreetLampStudios/RiverRush/archive/feature/events.zip)  
 **Step 3 :** Start MainBackend in "nl.tudelft.ti2806.riverrush.backend"  
 **Step 4 :** After about 5 seconds, start desktop.jar This will actually start the renderer  
